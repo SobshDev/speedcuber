@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "software-craft": {
+      "commit": "419165761572f58b64db8d06fea57941e5af1643",
+      "computedHash": "2c8b1588803d0a5ba374c17764b3f9197a551a1773a3b21b789c09e2956c2587",
+      "skillPath": "skills/software-craft/SKILL.md",
+      "source": "SobshDev/dev-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
