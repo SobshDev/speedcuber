@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "dev-skills": {
+      "source": {
+        "source": "github",
+        "repo": "SobshDev/dev-skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "software-craft@dev-skills": true
+  }
+}
